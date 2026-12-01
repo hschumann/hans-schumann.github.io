@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T19:32:39.820786-05:00",
+  "updated": "2026-11-30T22:18:08.889961-05:00",
   "timezone": "America/New_York",
   "lookback_days": 7,
   "lookback_games": 1,
@@ -130,6 +130,40 @@
       },
       {
         "rank": 5,
+        "game_id": "401910061",
+        "tipoff_utc": "2026-12-01T00:00:00Z",
+        "home_team": "CHA",
+        "away_team": "WSH",
+        "home_spread": -3.5,
+        "home_score_7d": -8.5,
+        "away_score_7d": -19.5,
+        "home_games_7d": 1,
+        "away_games_7d": 1,
+        "abs_diff": 11.0,
+        "bet_team": "WSH",
+        "bet_spread": 3.5,
+        "against_team": "CHA",
+        "message": "WSH +3.5 @ CHA (\u039411.0: WSH -19.5 vs CHA -8.5)"
+      },
+      {
+        "rank": 6,
+        "game_id": "401910062",
+        "tipoff_utc": "2026-12-01T00:00:00Z",
+        "home_team": "DET",
+        "away_team": "DEN",
+        "home_spread": -4.5,
+        "home_score_7d": -11.5,
+        "away_score_7d": -15.5,
+        "home_games_7d": 1,
+        "away_games_7d": 1,
+        "abs_diff": 4.0,
+        "bet_team": "DEN",
+        "bet_spread": 4.5,
+        "against_team": "DET",
+        "message": "DEN +4.5 @ DET (\u03944.0: DEN -15.5 vs DET -11.5)"
+      },
+      {
+        "rank": 7,
         "game_id": "401910066",
         "tipoff_utc": "2026-12-01T01:00:00Z",
         "home_team": "MIL",
@@ -149,10 +183,10 @@
   },
   "upcoming": null,
   "record": {
-    "wins": 48,
-    "losses": 47,
+    "wins": 49,
+    "losses": 48,
     "pushes": 0,
-    "pending": 3
+    "pending": 1
   },
   "history": [
     {
@@ -168,9 +202,10 @@
       "away_score_7d": -20.5,
       "abs_diff": 29.0,
       "message": "OKC -9.5 @ BKN (\u039429.0: OKC -20.5 vs BKN +8.5)",
-      "created_at": "2026-12-01T00:32:39+00:00",
-      "result": "pending",
-      "final_score": null
+      "created_at": "2026-12-01T03:18:08+00:00",
+      "result": "L",
+      "final_score": "OKC 109, BKN 101",
+      "bet_ats": -1.5
     },
     {
       "pick_date": "2026-11-30",
@@ -185,7 +220,7 @@
       "away_score_7d": -16.5,
       "abs_diff": 24.0,
       "message": "BOS -2.5 @ DAL (\u039424.0: BOS -16.5 vs DAL +7.5)",
-      "created_at": "2026-12-01T00:32:39+00:00",
+      "created_at": "2026-12-01T03:18:08+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -202,9 +237,10 @@
       "away_score_7d": 3.5,
       "abs_diff": 21.0,
       "message": "LAL +5.5 @ HOU (\u039421.0: LAL +3.5 vs HOU +24.5)",
-      "created_at": "2026-12-01T00:32:39+00:00",
-      "result": "pending",
-      "final_score": null
+      "created_at": "2026-12-01T03:18:08+00:00",
+      "result": "W",
+      "final_score": "LAL 105, HOU 110",
+      "bet_ats": 0.5
     },
     {
       "pick_date": "2026-11-29",
@@ -1923,22 +1959,22 @@
       "low": 87.5,
       "high": 100,
       "cutoff": 29.0,
-      "games": 34,
+      "games": 35,
       "wins": 22,
-      "losses": 12,
+      "losses": 13,
       "pushes": 0,
-      "accuracy": 0.6470588235294118
+      "accuracy": 0.6285714285714286
     },
     {
       "label": "75th\u201387.5th",
       "low": 75,
       "high": 87.5,
       "cutoff": 21.0,
-      "games": 28,
-      "wins": 12,
+      "games": 29,
+      "wins": 13,
       "losses": 16,
       "pushes": 0,
-      "accuracy": 0.42857142857142855
+      "accuracy": 0.4482758620689655
     },
     {
       "label": "62.5th\u201375th",
@@ -1967,11 +2003,11 @@
       "low": 37.5,
       "high": 50,
       "cutoff": 10.0,
-      "games": 28,
+      "games": 29,
       "wins": 11,
-      "losses": 17,
+      "losses": 18,
       "pushes": 0,
-      "accuracy": 0.39285714285714285
+      "accuracy": 0.3793103448275862
     },
     {
       "label": "25th\u201337.5th",
@@ -1989,11 +2025,11 @@
       "low": 12.5,
       "high": 25,
       "cutoff": 3.0,
-      "games": 26,
+      "games": 28,
       "wins": 11,
-      "losses": 15,
+      "losses": 17,
       "pushes": 0,
-      "accuracy": 0.4230769230769231
+      "accuracy": 0.39285714285714285
     },
     {
       "label": "0th\u201312.5th",
