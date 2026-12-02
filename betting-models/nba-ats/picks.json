@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T04:39:18.135036-05:00",
+  "updated": "2026-12-02T06:24:08.154626-05:00",
   "timezone": "America/New_York",
   "lookback_days": 7,
   "lookback_games": 1,
@@ -134,16 +134,16 @@
         "tipoff_utc": "2026-12-03T00:30:00Z",
         "home_team": "BOS",
         "away_team": "CHA",
-        "home_spread": -12.5,
+        "home_spread": -11.5,
         "home_score_7d": 21.5,
         "away_score_7d": 8.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 13.0,
         "bet_team": "CHA",
-        "bet_spread": 12.5,
+        "bet_spread": 11.5,
         "against_team": "BOS",
-        "message": "CHA +12.5 @ BOS (\u039413.0: CHA +8.5 vs BOS +21.5)"
+        "message": "CHA +11.5 @ BOS (\u039413.0: CHA +8.5 vs BOS +21.5)"
       },
       {
         "rank": 6,
@@ -202,16 +202,16 @@
         "tipoff_utc": "2026-12-03T01:00:00Z",
         "home_team": "NO",
         "away_team": "LAL",
-        "home_spread": 9.5,
+        "home_spread": 8.5,
         "home_score_7d": 6.5,
         "away_score_7d": 0.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 6.0,
         "bet_team": "LAL",
-        "bet_spread": -9.5,
+        "bet_spread": -8.5,
         "against_team": "NO",
-        "message": "LAL -9.5 @ NO (\u03946.0: LAL +0.5 vs NO +6.5)"
+        "message": "LAL -8.5 @ NO (\u03946.0: LAL +0.5 vs NO +6.5)"
       },
       {
         "rank": 10,
@@ -219,16 +219,16 @@
         "tipoff_utc": "2026-12-03T03:30:00Z",
         "home_team": "LAC",
         "away_team": "MIN",
-        "home_spread": 4.5,
+        "home_spread": 5.5,
         "home_score_7d": 16.5,
         "away_score_7d": 12.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 4.0,
         "bet_team": "MIN",
-        "bet_spread": -4.5,
+        "bet_spread": -5.5,
         "against_team": "LAC",
-        "message": "MIN -4.5 @ LAC (\u03944.0: MIN +12.5 vs LAC +16.5)"
+        "message": "MIN -5.5 @ LAC (\u03944.0: MIN +12.5 vs LAC +16.5)"
       },
       {
         "rank": 11,
@@ -270,7 +270,7 @@
       "away_score_7d": 11.5,
       "abs_diff": 33.0,
       "message": "DAL -1.5 vs ORL (\u039433.0: DAL -21.5 vs ORL +11.5)",
-      "created_at": "2026-12-02T09:39:18+00:00",
+      "created_at": "2026-12-02T11:24:08+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -287,7 +287,7 @@
       "away_score_7d": -13.5,
       "abs_diff": 29.0,
       "message": "NY -8.5 @ MIL (\u039429.0: NY -13.5 vs MIL +15.5)",
-      "created_at": "2026-12-02T09:39:18+00:00",
+      "created_at": "2026-12-02T11:24:08+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -304,7 +304,7 @@
       "away_score_7d": 20.5,
       "abs_diff": 23.0,
       "message": "ATL -6.5 vs IND (\u039423.0: ATL -2.5 vs IND +20.5)",
-      "created_at": "2026-12-02T09:39:18+00:00",
+      "created_at": "2026-12-02T11:24:08+00:00",
       "result": "pending",
       "final_score": null
     },
