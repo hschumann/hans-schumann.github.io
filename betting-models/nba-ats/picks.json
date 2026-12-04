@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:59:47.019030-05:00",
+  "updated": "2026-12-04T16:14:57.772900-05:00",
   "timezone": "America/New_York",
   "lookback_days": 7,
   "lookback_games": 1,
@@ -100,7 +100,7 @@
       "away_score_7d": 22.5,
       "abs_diff": 37.0,
       "message": "ATL +1.5 vs PHI (\u039437.0: ATL -14.5 vs PHI +22.5)",
-      "created_at": "2026-12-04T19:59:47+00:00",
+      "created_at": "2026-12-04T21:14:57+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -117,7 +117,7 @@
       "away_score_7d": -2.5,
       "abs_diff": 7.0,
       "message": "DAL +8.5 vs SA (\u03947.0: DAL -9.5 vs SA -2.5)",
-      "created_at": "2026-12-04T19:59:47+00:00",
+      "created_at": "2026-12-04T21:14:57+00:00",
       "result": "pending",
       "final_score": null
     },
