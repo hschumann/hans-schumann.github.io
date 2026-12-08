@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T19:55:37.880254-05:00",
+  "generated_at": "2026-12-07T21:39:50.527901-05:00",
   "pick_date": "2026-12-07",
   "lookback_days": 7,
   "lookback_games": 1,
   "sync": {
     "espn_games": 72,
-    "spreads_touched": 4,
-    "results_touched": 7,
+    "spreads_touched": 2,
+    "results_touched": 1,
     "odds_api_updates": 0
   },
   "picks": [
@@ -29,6 +29,23 @@
     },
     {
       "rank": 2,
+      "game_id": "401937103",
+      "tipoff_utc": "2026-12-08T00:00:00Z",
+      "home_team": "IND",
+      "away_team": "MIA",
+      "home_spread": -3.5,
+      "home_score_7d": 14.5,
+      "away_score_7d": -6.5,
+      "home_games_7d": 1,
+      "away_games_7d": 1,
+      "abs_diff": 21.0,
+      "bet_team": "MIA",
+      "bet_spread": 3.5,
+      "against_team": "IND",
+      "message": "MIA +3.5 @ IND (\u039421.0: MIA -6.5 vs IND +14.5)"
+    },
+    {
+      "rank": 3,
       "game_id": "401937106",
       "tipoff_utc": "2026-12-08T01:00:00Z",
       "home_team": "NO",

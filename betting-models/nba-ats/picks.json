@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:55:37.889154-05:00",
+  "updated": "2026-12-07T21:39:50.541620-05:00",
   "timezone": "America/New_York",
   "lookback_days": 7,
   "lookback_games": 1,
@@ -26,6 +26,23 @@
       },
       {
         "rank": 2,
+        "game_id": "401937103",
+        "tipoff_utc": "2026-12-08T00:00:00Z",
+        "home_team": "IND",
+        "away_team": "MIA",
+        "home_spread": -3.5,
+        "home_score_7d": 14.5,
+        "away_score_7d": -6.5,
+        "home_games_7d": 1,
+        "away_games_7d": 1,
+        "abs_diff": 21.0,
+        "bet_team": "MIA",
+        "bet_spread": 3.5,
+        "against_team": "IND",
+        "message": "MIA +3.5 @ IND (\u039421.0: MIA -6.5 vs IND +14.5)"
+      },
+      {
+        "rank": 3,
         "game_id": "401937106",
         "tipoff_utc": "2026-12-08T01:00:00Z",
         "home_team": "NO",
@@ -62,6 +79,23 @@
       },
       {
         "rank": 2,
+        "game_id": "401937103",
+        "tipoff_utc": "2026-12-08T00:00:00Z",
+        "home_team": "IND",
+        "away_team": "MIA",
+        "home_spread": -3.5,
+        "home_score_7d": 14.5,
+        "away_score_7d": -6.5,
+        "home_games_7d": 1,
+        "away_games_7d": 1,
+        "abs_diff": 21.0,
+        "bet_team": "MIA",
+        "bet_spread": 3.5,
+        "against_team": "IND",
+        "message": "MIA +3.5 @ IND (\u039421.0: MIA -6.5 vs IND +14.5)"
+      },
+      {
+        "rank": 3,
         "game_id": "401937106",
         "tipoff_utc": "2026-12-08T01:00:00Z",
         "home_team": "NO",
@@ -82,7 +116,7 @@
   "upcoming": null,
   "record": {
     "wins": 56,
-    "losses": 55,
+    "losses": 56,
     "pushes": 0,
     "pending": 2
   },
@@ -100,13 +134,31 @@
       "away_score_7d": 19.5,
       "abs_diff": 28.0,
       "message": "CHI -1.5 vs BKN (\u039428.0: CHI -8.5 vs BKN +19.5)",
-      "created_at": "2026-12-08T00:55:37+00:00",
+      "created_at": "2026-12-08T02:39:50+00:00",
       "result": "pending",
       "final_score": null
     },
     {
       "pick_date": "2026-12-07",
       "rank": 2,
+      "game_id": "401937103",
+      "bet_team": "MIA",
+      "bet_spread": 3.5,
+      "home_team": "IND",
+      "away_team": "MIA",
+      "against_team": "IND",
+      "home_score_7d": 14.5,
+      "away_score_7d": -6.5,
+      "abs_diff": 21.0,
+      "message": "MIA +3.5 @ IND (\u039421.0: MIA -6.5 vs IND +14.5)",
+      "created_at": "2026-12-08T02:39:50+00:00",
+      "result": "L",
+      "final_score": "MIA 110, IND 138",
+      "bet_ats": -24.5
+    },
+    {
+      "pick_date": "2026-12-07",
+      "rank": 3,
       "game_id": "401937106",
       "bet_team": "GS",
       "bet_spread": -2.5,
@@ -117,7 +169,7 @@
       "away_score_7d": -8.5,
       "abs_diff": 11.0,
       "message": "GS -2.5 @ NO (\u039411.0: GS -8.5 vs NO +2.5)",
-      "created_at": "2026-12-08T00:55:37+00:00",
+      "created_at": "2026-12-08T02:39:50+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -2137,11 +2189,11 @@
       "low": 75,
       "high": 87.5,
       "cutoff": 21.0,
-      "games": 35,
+      "games": 36,
       "wins": 16,
-      "losses": 19,
+      "losses": 20,
       "pushes": 0,
-      "accuracy": 0.45714285714285713
+      "accuracy": 0.4444444444444444
     },
     {
       "label": "62.5th\u201375th",
