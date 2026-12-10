@@ -1,48 +1,13 @@
 {
-  "generated_at": "2026-12-08T18:49:52.992337-05:00",
-  "pick_date": "2026-12-08",
+  "generated_at": "2026-12-09T20:52:38.117995-05:00",
+  "pick_date": "2026-12-09",
   "lookback_days": 7,
   "lookback_games": 1,
   "sync": {
-    "espn_games": 74,
-    "spreads_touched": 0,
-    "results_touched": 0,
+    "espn_games": 70,
+    "spreads_touched": 13,
+    "results_touched": 2,
     "odds_api_updates": 0
   },
-  "picks": [
-    {
-      "rank": 1,
-      "game_id": "401937080",
-      "tipoff_utc": "2026-12-09T02:30:00Z",
-      "home_team": "MEM",
-      "away_team": "SA",
-      "home_spread": 9.5,
-      "home_score_7d": 18.5,
-      "away_score_7d": -1.5,
-      "home_games_7d": 1,
-      "away_games_7d": 1,
-      "abs_diff": 20.0,
-      "bet_team": "SA",
-      "bet_spread": -9.5,
-      "against_team": "MEM",
-      "message": "SA -9.5 @ MEM (\u039420.0: SA -1.5 vs MEM +18.5)"
-    },
-    {
-      "rank": 2,
-      "game_id": "401937079",
-      "tipoff_utc": "2026-12-09T00:00:00Z",
-      "home_team": "ATL",
-      "away_team": "BOS",
-      "home_spread": 5.5,
-      "home_score_7d": 10.5,
-      "away_score_7d": 8.5,
-      "home_games_7d": 1,
-      "away_games_7d": 1,
-      "abs_diff": 2.0,
-      "bet_team": "BOS",
-      "bet_spread": -5.5,
-      "against_team": "ATL",
-      "message": "BOS -5.5 @ ATL (\u03942.0: BOS +8.5 vs ATL +10.5)"
-    }
-  ]
+  "picks": []
 }
