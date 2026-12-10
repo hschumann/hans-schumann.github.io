@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:52:38.129319-05:00",
+  "updated": "2026-12-09T22:47:34.335815-05:00",
   "timezone": "America/New_York",
   "lookback_days": 7,
   "lookback_games": 1,
@@ -18,16 +18,16 @@
         "tipoff_utc": "2026-12-11T00:00:00Z",
         "home_team": "ORL",
         "away_team": "CHI",
-        "home_spread": -8.5,
+        "home_spread": -7.5,
         "home_score_7d": 14.5,
         "away_score_7d": -28.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 43.0,
         "bet_team": "CHI",
-        "bet_spread": 8.5,
+        "bet_spread": 7.5,
         "against_team": "ORL",
-        "message": "CHI +8.5 @ ORL (\u039443.0: CHI -28.5 vs ORL +14.5)"
+        "message": "CHI +7.5 @ ORL (\u039443.0: CHI -28.5 vs ORL +14.5)"
       },
       {
         "rank": 2,
@@ -71,16 +71,16 @@
         "tipoff_utc": "2026-12-11T00:00:00Z",
         "home_team": "ORL",
         "away_team": "CHI",
-        "home_spread": -8.5,
+        "home_spread": -7.5,
         "home_score_7d": 14.5,
         "away_score_7d": -28.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 43.0,
         "bet_team": "CHI",
-        "bet_spread": 8.5,
+        "bet_spread": 7.5,
         "against_team": "ORL",
-        "message": "CHI +8.5 @ ORL (\u039443.0: CHI -28.5 vs ORL +14.5)"
+        "message": "CHI +7.5 @ ORL (\u039443.0: CHI -28.5 vs ORL +14.5)"
       },
       {
         "rank": 2,
@@ -135,6 +135,23 @@
       },
       {
         "rank": 5,
+        "game_id": "401937115",
+        "tipoff_utc": "2026-12-11T03:00:00Z",
+        "home_team": "LAL",
+        "away_team": "UTAH",
+        "home_spread": -6.5,
+        "home_score_7d": 5.5,
+        "away_score_7d": 24.5,
+        "home_games_7d": 1,
+        "away_games_7d": 1,
+        "abs_diff": 19.0,
+        "bet_team": "LAL",
+        "bet_spread": -6.5,
+        "against_team": "UTAH",
+        "message": "LAL -6.5 vs UTAH (\u039419.0: LAL +5.5 vs UTAH +24.5)"
+      },
+      {
+        "rank": 6,
         "game_id": "401937107",
         "tipoff_utc": "2026-12-11T00:00:00Z",
         "home_team": "CHA",
@@ -151,7 +168,7 @@
         "message": "NY -4.5 @ CHA (\u039413.0: NY -13.5 vs CHA -0.5)"
       },
       {
-        "rank": 6,
+        "rank": 7,
         "game_id": "401937109",
         "tipoff_utc": "2026-12-11T00:00:00Z",
         "home_team": "WSH",
@@ -168,7 +185,7 @@
         "message": "WSH +5.5 vs IND (\u039411.0: WSH +13.5 vs IND +24.5)"
       },
       {
-        "rank": 7,
+        "rank": 8,
         "game_id": "401937111",
         "tipoff_utc": "2026-12-11T00:30:00Z",
         "home_team": "MIA",
@@ -185,7 +202,7 @@
         "message": "MIA -1.5 vs CLE (\u039410.0: MIA -24.5 vs CLE -14.5)"
       },
       {
-        "rank": 8,
+        "rank": 9,
         "game_id": "401937116",
         "tipoff_utc": "2026-12-11T03:00:00Z",
         "home_team": "SAC",
@@ -202,24 +219,24 @@
         "message": "MIN -9.5 @ SAC (\u03948.0: MIN -6.5 vs SAC +1.5)"
       },
       {
-        "rank": 9,
+        "rank": 10,
         "game_id": "401937117",
         "tipoff_utc": "2026-12-11T03:30:00Z",
         "home_team": "LAC",
         "away_team": "HOU",
-        "home_spread": 9.5,
+        "home_spread": 8.5,
         "home_score_7d": 6.5,
         "away_score_7d": 1.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 5.0,
         "bet_team": "HOU",
-        "bet_spread": -9.5,
+        "bet_spread": -8.5,
         "against_team": "LAC",
-        "message": "HOU -9.5 @ LAC (\u03945.0: HOU +1.5 vs LAC +6.5)"
+        "message": "HOU -8.5 @ LAC (\u03945.0: HOU +1.5 vs LAC +6.5)"
       },
       {
-        "rank": 10,
+        "rank": 11,
         "game_id": "401937113",
         "tipoff_utc": "2026-12-11T02:00:00Z",
         "home_team": "PHX",
@@ -236,7 +253,7 @@
         "message": "OKC -3.5 @ PHX (\u03944.0: OKC -5.5 vs PHX -1.5)"
       },
       {
-        "rank": 11,
+        "rank": 12,
         "game_id": "401938680",
         "tipoff_utc": "2026-12-11T00:00:00Z",
         "home_team": "PHI",
@@ -253,7 +270,7 @@
         "message": "PHI -5.5 vs DET (\u03942.0: PHI -10.5 vs DET -8.5)"
       },
       {
-        "rank": 12,
+        "rank": 13,
         "game_id": "401937114",
         "tipoff_utc": "2026-12-11T03:00:00Z",
         "home_team": "GS",
