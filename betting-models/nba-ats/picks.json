@@ -1,15 +1,10 @@
 {
-  "updated": "2026-12-09T22:47:34.335815-05:00",
+  "updated": "2026-12-10T23:55:21.912343-05:00",
   "timezone": "America/New_York",
   "lookback_days": 7,
   "lookback_games": 1,
   "grade_start": "2026-10-27",
   "today": {
-    "pick_date": "2026-12-09",
-    "picks": [],
-    "slate": []
-  },
-  "upcoming": {
     "pick_date": "2026-12-10",
     "picks": [
       {
@@ -288,13 +283,68 @@
       }
     ]
   },
+  "upcoming": null,
   "record": {
-    "wins": 58,
-    "losses": 58,
+    "wins": 59,
+    "losses": 60,
     "pushes": 0,
     "pending": 0
   },
   "history": [
+    {
+      "pick_date": "2026-12-10",
+      "rank": 1,
+      "game_id": "401937108",
+      "bet_team": "CHI",
+      "bet_spread": 7.5,
+      "home_team": "ORL",
+      "away_team": "CHI",
+      "against_team": "ORL",
+      "home_score_7d": 14.5,
+      "away_score_7d": -28.5,
+      "abs_diff": 43.0,
+      "message": "CHI +7.5 @ ORL (\u039443.0: CHI -28.5 vs ORL +14.5)",
+      "created_at": "2026-12-11T04:55:21+00:00",
+      "result": "W",
+      "final_score": "CHI 106, ORL 101",
+      "bet_ats": 12.5
+    },
+    {
+      "pick_date": "2026-12-10",
+      "rank": 2,
+      "game_id": "401937110",
+      "bet_team": "NO",
+      "bet_spread": 1.5,
+      "home_team": "BKN",
+      "away_team": "NO",
+      "against_team": "BKN",
+      "home_score_7d": 28.5,
+      "away_score_7d": 1.5,
+      "abs_diff": 27.0,
+      "message": "NO +1.5 @ BKN (\u039427.0: NO +1.5 vs BKN +28.5)",
+      "created_at": "2026-12-11T04:55:21+00:00",
+      "result": "L",
+      "final_score": "NO 116, BKN 121",
+      "bet_ats": -3.5
+    },
+    {
+      "pick_date": "2026-12-10",
+      "rank": 3,
+      "game_id": "401937112",
+      "bet_team": "MIL",
+      "bet_spread": 6.5,
+      "home_team": "MIL",
+      "away_team": "TOR",
+      "against_team": "TOR",
+      "home_score_7d": -24.5,
+      "away_score_7d": 0.5,
+      "abs_diff": 25.0,
+      "message": "MIL +6.5 vs TOR (\u039425.0: MIL -24.5 vs TOR +0.5)",
+      "created_at": "2026-12-11T04:55:21+00:00",
+      "result": "L",
+      "final_score": "TOR 130, MIL 119",
+      "bet_ats": -4.5
+    },
     {
       "pick_date": "2026-12-08",
       "rank": 1,
@@ -2390,55 +2440,55 @@
       "low": 87.5,
       "high": 100,
       "cutoff": 29.0,
-      "games": 40,
-      "wins": 24,
+      "games": 41,
+      "wins": 25,
       "losses": 16,
       "pushes": 0,
-      "accuracy": 0.6
+      "accuracy": 0.6097560975609756
     },
     {
       "label": "75th\u201387.5th",
       "low": 75,
       "high": 87.5,
       "cutoff": 21.0,
-      "games": 37,
+      "games": 39,
       "wins": 16,
-      "losses": 21,
+      "losses": 23,
       "pushes": 0,
-      "accuracy": 0.43243243243243246
+      "accuracy": 0.41025641025641024
     },
     {
       "label": "62.5th\u201375th",
       "low": 62.5,
       "high": 75,
-      "cutoff": 15.0,
-      "games": 42,
-      "wins": 16,
-      "losses": 26,
+      "cutoff": 15.25,
+      "games": 32,
+      "wins": 13,
+      "losses": 19,
       "pushes": 0,
-      "accuracy": 0.38095238095238093
+      "accuracy": 0.40625
     },
     {
       "label": "50th\u201362.5th",
       "low": 50,
       "high": 62.5,
       "cutoff": 12.0,
-      "games": 34,
-      "wins": 15,
-      "losses": 19,
+      "games": 46,
+      "wins": 19,
+      "losses": 27,
       "pushes": 0,
-      "accuracy": 0.4411764705882353
+      "accuracy": 0.41304347826086957
     },
     {
       "label": "37.5th\u201350th",
       "low": 37.5,
       "high": 50,
       "cutoff": 10.0,
-      "games": 32,
-      "wins": 13,
+      "games": 34,
+      "wins": 15,
       "losses": 19,
       "pushes": 0,
-      "accuracy": 0.40625
+      "accuracy": 0.4411764705882353
     },
     {
       "label": "25th\u201337.5th",
@@ -2456,22 +2506,22 @@
       "low": 12.5,
       "high": 25,
       "cutoff": 3.0,
-      "games": 33,
-      "wins": 13,
+      "games": 34,
+      "wins": 14,
       "losses": 20,
       "pushes": 0,
-      "accuracy": 0.3939393939393939
+      "accuracy": 0.4117647058823529
     },
     {
       "label": "0th\u201312.5th",
       "low": 0,
       "high": 12.5,
       "cutoff": 0.0,
-      "games": 32,
+      "games": 33,
       "wins": 14,
-      "losses": 18,
+      "losses": 19,
       "pushes": 0,
-      "accuracy": 0.4375
+      "accuracy": 0.42424242424242425
     }
   ]
 }
