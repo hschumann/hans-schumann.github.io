@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T22:26:51.226234-05:00",
+  "updated": "2026-12-12T23:57:08.461671-05:00",
   "timezone": "America/New_York",
   "lookback_days": 7,
   "lookback_games": 1,
@@ -201,9 +201,9 @@
   "upcoming": null,
   "record": {
     "wins": 59,
-    "losses": 61,
+    "losses": 63,
     "pushes": 0,
-    "pending": 3
+    "pending": 1
   },
   "history": [
     {
@@ -219,9 +219,10 @@
       "away_score_7d": 26.5,
       "abs_diff": 75.0,
       "message": "CLE -3.5 vs GS (\u039475.0: CLE -48.5 vs GS +26.5)",
-      "created_at": "2026-12-13T03:26:51+00:00",
-      "result": "pending",
-      "final_score": null
+      "created_at": "2026-12-13T04:57:08+00:00",
+      "result": "L",
+      "final_score": "GS 116, CLE 106",
+      "bet_ats": -13.5
     },
     {
       "pick_date": "2026-12-12",
@@ -236,9 +237,10 @@
       "away_score_7d": 6.5,
       "abs_diff": 42.0,
       "message": "NY +2.5 @ MIA (\u039442.0: NY +6.5 vs MIA +48.5)",
-      "created_at": "2026-12-13T03:26:51+00:00",
-      "result": "pending",
-      "final_score": null
+      "created_at": "2026-12-13T04:57:08+00:00",
+      "result": "L",
+      "final_score": "NY 98, MIA 104",
+      "bet_ats": -3.5
     },
     {
       "pick_date": "2026-12-12",
@@ -253,7 +255,7 @@
       "away_score_7d": -26.5,
       "abs_diff": 34.0,
       "message": "DEN -5.5 @ UTAH (\u039434.0: DEN -26.5 vs UTAH +7.5)",
-      "created_at": "2026-12-13T03:26:51+00:00",
+      "created_at": "2026-12-13T04:57:08+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -2424,11 +2426,11 @@
       "low": 87.5,
       "high": 100,
       "cutoff": 29.0,
-      "games": 41,
+      "games": 43,
       "wins": 25,
-      "losses": 16,
+      "losses": 18,
       "pushes": 0,
-      "accuracy": 0.6097560975609756
+      "accuracy": 0.5813953488372093
     },
     {
       "label": "75th\u201387.5th",
@@ -2490,11 +2492,11 @@
       "low": 12.5,
       "high": 25,
       "cutoff": 3.0,
-      "games": 36,
+      "games": 37,
       "wins": 16,
-      "losses": 20,
+      "losses": 21,
       "pushes": 0,
-      "accuracy": 0.4444444444444444
+      "accuracy": 0.43243243243243246
     },
     {
       "label": "0th\u201312.5th",
