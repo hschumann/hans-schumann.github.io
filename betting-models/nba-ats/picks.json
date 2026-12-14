@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:48:50.840609-05:00",
+  "updated": "2026-12-13T23:00:57.164520-05:00",
   "timezone": "America/New_York",
   "lookback_days": 7,
   "lookback_games": 1,
@@ -185,7 +185,7 @@
       "away_score_7d": 22.5,
       "abs_diff": 29.0,
       "message": "IND -1.5 vs DET (\u039429.0: IND -6.5 vs DET +22.5)",
-      "created_at": "2026-12-14T02:48:50+00:00",
+      "created_at": "2026-12-14T04:00:57+00:00",
       "result": "W",
       "final_score": "DET 108, IND 122",
       "bet_ats": 12.5
@@ -203,7 +203,7 @@
       "away_score_7d": -3.5,
       "abs_diff": 16.0,
       "message": "NO -4.5 @ SAC (\u039416.0: NO -3.5 vs SAC +12.5)",
-      "created_at": "2026-12-14T02:48:50+00:00",
+      "created_at": "2026-12-14T04:00:57+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -220,7 +220,7 @@
       "away_score_7d": 4.5,
       "abs_diff": 11.0,
       "message": "TOR +4.5 @ OKC (\u039411.0: TOR +4.5 vs OKC +15.5)",
-      "created_at": "2026-12-14T02:48:50+00:00",
+      "created_at": "2026-12-14T04:00:57+00:00",
       "result": "L",
       "final_score": "TOR 110, OKC 116",
       "bet_ats": -1.5
