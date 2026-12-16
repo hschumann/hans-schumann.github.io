@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T01:10:52.470267-05:00",
+  "generated_at": "2026-12-16T15:30:50.256089-05:00",
   "pick_date": "2026-12-16",
   "lookback_days": 7,
   "lookback_games": 1,
   "sync": {
     "espn_games": 82,
-    "spreads_touched": 3,
-    "results_touched": 0,
+    "spreads_touched": 9,
+    "results_touched": 1,
     "odds_api_updates": 0
   },
   "picks": [
@@ -33,16 +33,16 @@
       "tipoff_utc": "2026-12-17T00:00:00Z",
       "home_team": "ORL",
       "away_team": "CLE",
-      "home_spread": -3.5,
+      "home_spread": -2.5,
       "home_score_7d": 34.5,
       "away_score_7d": 0.5,
       "home_games_7d": 1,
       "away_games_7d": 1,
       "abs_diff": 34.0,
       "bet_team": "CLE",
-      "bet_spread": 3.5,
+      "bet_spread": 2.5,
       "against_team": "ORL",
-      "message": "CLE +3.5 @ ORL (\u039434.0: CLE +0.5 vs ORL +34.5)"
+      "message": "CLE +2.5 @ ORL (\u039434.0: CLE +0.5 vs ORL +34.5)"
     },
     {
       "rank": 3,
