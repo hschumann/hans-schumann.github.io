@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:20:28.612418-05:00",
+  "updated": "2026-12-16T01:10:52.482607-05:00",
   "timezone": "America/New_York",
   "lookback_days": 7,
   "lookback_games": 1,
@@ -26,6 +26,23 @@
       },
       {
         "rank": 2,
+        "game_id": "401910121",
+        "tipoff_utc": "2026-12-17T00:00:00Z",
+        "home_team": "ORL",
+        "away_team": "CLE",
+        "home_spread": -3.5,
+        "home_score_7d": 34.5,
+        "away_score_7d": 0.5,
+        "home_games_7d": 1,
+        "away_games_7d": 1,
+        "abs_diff": 34.0,
+        "bet_team": "CLE",
+        "bet_spread": 3.5,
+        "against_team": "ORL",
+        "message": "CLE +3.5 @ ORL (\u039434.0: CLE +0.5 vs ORL +34.5)"
+      },
+      {
+        "rank": 3,
         "game_id": "401910119",
         "tipoff_utc": "2026-12-17T00:00:00Z",
         "home_team": "DET",
@@ -40,23 +57,6 @@
         "bet_spread": -5.5,
         "against_team": "PHX",
         "message": "DET -5.5 vs PHX (\u039426.0: DET -10.5 vs PHX +15.5)"
-      },
-      {
-        "rank": 3,
-        "game_id": "401910120",
-        "tipoff_utc": "2026-12-17T00:00:00Z",
-        "home_team": "IND",
-        "away_team": "GS",
-        "home_spread": -1.5,
-        "home_score_7d": 12.5,
-        "away_score_7d": -7.5,
-        "home_games_7d": 1,
-        "away_games_7d": 1,
-        "abs_diff": 20.0,
-        "bet_team": "GS",
-        "bet_spread": 1.5,
-        "against_team": "IND",
-        "message": "GS +1.5 @ IND (\u039420.0: GS -7.5 vs IND +12.5)"
       }
     ],
     "slate": [
@@ -79,6 +79,23 @@
       },
       {
         "rank": 2,
+        "game_id": "401910121",
+        "tipoff_utc": "2026-12-17T00:00:00Z",
+        "home_team": "ORL",
+        "away_team": "CLE",
+        "home_spread": -3.5,
+        "home_score_7d": 34.5,
+        "away_score_7d": 0.5,
+        "home_games_7d": 1,
+        "away_games_7d": 1,
+        "abs_diff": 34.0,
+        "bet_team": "CLE",
+        "bet_spread": 3.5,
+        "against_team": "ORL",
+        "message": "CLE +3.5 @ ORL (\u039434.0: CLE +0.5 vs ORL +34.5)"
+      },
+      {
+        "rank": 3,
         "game_id": "401910119",
         "tipoff_utc": "2026-12-17T00:00:00Z",
         "home_team": "DET",
@@ -95,7 +112,7 @@
         "message": "DET -5.5 vs PHX (\u039426.0: DET -10.5 vs PHX +15.5)"
       },
       {
-        "rank": 3,
+        "rank": 4,
         "game_id": "401910120",
         "tipoff_utc": "2026-12-17T00:00:00Z",
         "home_team": "IND",
@@ -112,7 +129,24 @@
         "message": "GS +1.5 @ IND (\u039420.0: GS -7.5 vs IND +12.5)"
       },
       {
-        "rank": 4,
+        "rank": 5,
+        "game_id": "401910123",
+        "tipoff_utc": "2026-12-17T00:30:00Z",
+        "home_team": "TOR",
+        "away_team": "SA",
+        "home_spread": 1.5,
+        "home_score_7d": -12.5,
+        "away_score_7d": -0.5,
+        "home_games_7d": 1,
+        "away_games_7d": 1,
+        "abs_diff": 12.0,
+        "bet_team": "TOR",
+        "bet_spread": 1.5,
+        "against_team": "SA",
+        "message": "TOR +1.5 vs SA (\u039412.0: TOR -12.5 vs SA -0.5)"
+      },
+      {
+        "rank": 6,
         "game_id": "401910118",
         "tipoff_utc": "2026-12-17T00:00:00Z",
         "home_team": "CHA",
@@ -129,7 +163,7 @@
         "message": "LAC +3.5 @ CHA (\u039411.0: LAC +1.5 vs CHA +12.5)"
       },
       {
-        "rank": 5,
+        "rank": 7,
         "game_id": "401910125",
         "tipoff_utc": "2026-12-17T01:00:00Z",
         "home_team": "MEM",
@@ -146,7 +180,7 @@
         "message": "MIA -2.5 @ MEM (\u039411.0: MIA -3.5 vs MEM +7.5)"
       },
       {
-        "rank": 6,
+        "rank": 8,
         "game_id": "401910127",
         "tipoff_utc": "2026-12-17T01:00:00Z",
         "home_team": "OKC",
@@ -163,7 +197,7 @@
         "message": "SAC +14.5 @ OKC (\u03949.0: SAC -7.5 vs OKC +1.5)"
       },
       {
-        "rank": 7,
+        "rank": 9,
         "game_id": "401910126",
         "tipoff_utc": "2026-12-17T01:00:00Z",
         "home_team": "NO",
@@ -180,7 +214,7 @@
         "message": "NO +6.5 vs NY (\u03948.0: NO -0.5 vs NY +7.5)"
       },
       {
-        "rank": 8,
+        "rank": 10,
         "game_id": "401910122",
         "tipoff_utc": "2026-12-17T00:30:00Z",
         "home_team": "BKN",
@@ -197,24 +231,24 @@
         "message": "DAL -3.5 @ BKN (\u03942.0: DAL +8.5 vs BKN +10.5)"
       },
       {
-        "rank": 9,
+        "rank": 11,
         "game_id": "401910124",
         "tipoff_utc": "2026-12-17T01:00:00Z",
         "home_team": "CHI",
         "away_team": "UTAH",
-        "home_spread": -1.5,
+        "home_spread": -2.5,
         "home_score_7d": 3.5,
         "away_score_7d": 1.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 2.0,
         "bet_team": "UTAH",
-        "bet_spread": 1.5,
+        "bet_spread": 2.5,
         "against_team": "CHI",
-        "message": "UTAH +1.5 @ CHI (\u03942.0: UTAH +1.5 vs CHI +3.5)"
+        "message": "UTAH +2.5 @ CHI (\u03942.0: UTAH +1.5 vs CHI +3.5)"
       },
       {
-        "rank": 10,
+        "rank": 12,
         "game_id": "401910129",
         "tipoff_utc": "2026-12-17T02:30:00Z",
         "home_team": "MIN",
@@ -231,7 +265,7 @@
         "message": "MIN -2.5 vs LAL (\u03942.0: MIN -1.5 vs LAL +0.5)"
       },
       {
-        "rank": 11,
+        "rank": 13,
         "game_id": "401910128",
         "tipoff_utc": "2026-12-17T01:30:00Z",
         "home_team": "HOU",
@@ -270,13 +304,30 @@
       "away_score_7d": -19.5,
       "abs_diff": 39.0,
       "message": "WSH +11.5 @ BOS (\u039439.0: WSH -19.5 vs BOS +19.5)",
-      "created_at": "2026-12-16T05:20:28+00:00",
+      "created_at": "2026-12-16T06:10:52+00:00",
       "result": "pending",
       "final_score": null
     },
     {
       "pick_date": "2026-12-16",
       "rank": 2,
+      "game_id": "401910121",
+      "bet_team": "CLE",
+      "bet_spread": 3.5,
+      "home_team": "ORL",
+      "away_team": "CLE",
+      "against_team": "ORL",
+      "home_score_7d": 34.5,
+      "away_score_7d": 0.5,
+      "abs_diff": 34.0,
+      "message": "CLE +3.5 @ ORL (\u039434.0: CLE +0.5 vs ORL +34.5)",
+      "created_at": "2026-12-16T06:10:52+00:00",
+      "result": "pending",
+      "final_score": null
+    },
+    {
+      "pick_date": "2026-12-16",
+      "rank": 3,
       "game_id": "401910119",
       "bet_team": "DET",
       "bet_spread": -5.5,
@@ -287,24 +338,7 @@
       "away_score_7d": 15.5,
       "abs_diff": 26.0,
       "message": "DET -5.5 vs PHX (\u039426.0: DET -10.5 vs PHX +15.5)",
-      "created_at": "2026-12-16T05:20:28+00:00",
-      "result": "pending",
-      "final_score": null
-    },
-    {
-      "pick_date": "2026-12-16",
-      "rank": 3,
-      "game_id": "401910120",
-      "bet_team": "GS",
-      "bet_spread": 1.5,
-      "home_team": "IND",
-      "away_team": "GS",
-      "against_team": "IND",
-      "home_score_7d": 12.5,
-      "away_score_7d": -7.5,
-      "abs_diff": 20.0,
-      "message": "GS +1.5 @ IND (\u039420.0: GS -7.5 vs IND +12.5)",
-      "created_at": "2026-12-16T05:20:28+00:00",
+      "created_at": "2026-12-16T06:10:52+00:00",
       "result": "pending",
       "final_score": null
     },

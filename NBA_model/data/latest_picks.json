@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T00:20:28.597980-05:00",
+  "generated_at": "2026-12-16T01:10:52.470267-05:00",
   "pick_date": "2026-12-16",
   "lookback_days": 7,
   "lookback_games": 1,
   "sync": {
     "espn_games": 82,
-    "spreads_touched": 11,
-    "results_touched": 1,
+    "spreads_touched": 3,
+    "results_touched": 0,
     "odds_api_updates": 0
   },
   "picks": [
@@ -29,6 +29,23 @@
     },
     {
       "rank": 2,
+      "game_id": "401910121",
+      "tipoff_utc": "2026-12-17T00:00:00Z",
+      "home_team": "ORL",
+      "away_team": "CLE",
+      "home_spread": -3.5,
+      "home_score_7d": 34.5,
+      "away_score_7d": 0.5,
+      "home_games_7d": 1,
+      "away_games_7d": 1,
+      "abs_diff": 34.0,
+      "bet_team": "CLE",
+      "bet_spread": 3.5,
+      "against_team": "ORL",
+      "message": "CLE +3.5 @ ORL (\u039434.0: CLE +0.5 vs ORL +34.5)"
+    },
+    {
+      "rank": 3,
       "game_id": "401910119",
       "tipoff_utc": "2026-12-17T00:00:00Z",
       "home_team": "DET",
@@ -43,23 +60,6 @@
       "bet_spread": -5.5,
       "against_team": "PHX",
       "message": "DET -5.5 vs PHX (\u039426.0: DET -10.5 vs PHX +15.5)"
-    },
-    {
-      "rank": 3,
-      "game_id": "401910120",
-      "tipoff_utc": "2026-12-17T00:00:00Z",
-      "home_team": "IND",
-      "away_team": "GS",
-      "home_spread": -1.5,
-      "home_score_7d": 12.5,
-      "away_score_7d": -7.5,
-      "home_games_7d": 1,
-      "away_games_7d": 1,
-      "abs_diff": 20.0,
-      "bet_team": "GS",
-      "bet_spread": 1.5,
-      "against_team": "IND",
-      "message": "GS +1.5 @ IND (\u039420.0: GS -7.5 vs IND +12.5)"
     }
   ]
 }
