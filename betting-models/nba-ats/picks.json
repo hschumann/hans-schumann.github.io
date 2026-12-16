@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:30:50.271050-05:00",
+  "updated": "2026-12-16T16:26:18.330048-05:00",
   "timezone": "America/New_York",
   "lookback_days": 7,
   "lookback_games": 1,
@@ -185,16 +185,16 @@
         "tipoff_utc": "2026-12-17T01:00:00Z",
         "home_team": "OKC",
         "away_team": "SAC",
-        "home_spread": -13.5,
+        "home_spread": -14.5,
         "home_score_7d": 1.5,
         "away_score_7d": -7.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 9.0,
         "bet_team": "SAC",
-        "bet_spread": 13.5,
+        "bet_spread": 14.5,
         "against_team": "OKC",
-        "message": "SAC +13.5 @ OKC (\u03949.0: SAC -7.5 vs OKC +1.5)"
+        "message": "SAC +14.5 @ OKC (\u03949.0: SAC -7.5 vs OKC +1.5)"
       },
       {
         "rank": 9,
@@ -304,7 +304,7 @@
       "away_score_7d": -19.5,
       "abs_diff": 39.0,
       "message": "WSH +11.5 @ BOS (\u039439.0: WSH -19.5 vs BOS +19.5)",
-      "created_at": "2026-12-16T20:30:50+00:00",
+      "created_at": "2026-12-16T21:26:18+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -321,7 +321,7 @@
       "away_score_7d": 0.5,
       "abs_diff": 34.0,
       "message": "CLE +2.5 @ ORL (\u039434.0: CLE +0.5 vs ORL +34.5)",
-      "created_at": "2026-12-16T20:30:50+00:00",
+      "created_at": "2026-12-16T21:26:18+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -338,7 +338,7 @@
       "away_score_7d": 15.5,
       "abs_diff": 26.0,
       "message": "DET -5.5 vs PHX (\u039426.0: DET -10.5 vs PHX +15.5)",
-      "created_at": "2026-12-16T20:30:50+00:00",
+      "created_at": "2026-12-16T21:26:18+00:00",
       "result": "pending",
       "final_score": null
     },
