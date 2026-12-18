@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:00:21.798441-05:00",
+  "updated": "2026-12-18T12:55:11.361595-05:00",
   "timezone": "America/New_York",
   "lookback_days": 7,
   "lookback_games": 1,
@@ -47,16 +47,16 @@
         "tipoff_utc": "2026-12-19T00:00:00Z",
         "home_team": "CHA",
         "away_team": "OKC",
-        "home_spread": 4.5,
+        "home_spread": 3.5,
         "home_score_7d": 19.5,
         "away_score_7d": -3.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 23.0,
         "bet_team": "OKC",
-        "bet_spread": -4.5,
+        "bet_spread": -3.5,
         "against_team": "CHA",
-        "message": "OKC -4.5 @ CHA (\u039423.0: OKC -3.5 vs CHA +19.5)"
+        "message": "OKC -3.5 @ CHA (\u039423.0: OKC -3.5 vs CHA +19.5)"
       }
     ],
     "slate": [
@@ -100,16 +100,16 @@
         "tipoff_utc": "2026-12-19T00:00:00Z",
         "home_team": "CHA",
         "away_team": "OKC",
-        "home_spread": 4.5,
+        "home_spread": 3.5,
         "home_score_7d": 19.5,
         "away_score_7d": -3.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 23.0,
         "bet_team": "OKC",
-        "bet_spread": -4.5,
+        "bet_spread": -3.5,
         "against_team": "CHA",
-        "message": "OKC -4.5 @ CHA (\u039423.0: OKC -3.5 vs CHA +19.5)"
+        "message": "OKC -3.5 @ CHA (\u039423.0: OKC -3.5 vs CHA +19.5)"
       },
       {
         "rank": 4,
@@ -134,16 +134,16 @@
         "tipoff_utc": "2026-12-19T01:00:00Z",
         "home_team": "SA",
         "away_team": "CHI",
-        "home_spread": -12.5,
+        "home_spread": -13.5,
         "home_score_7d": 16.5,
         "away_score_7d": 33.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 17.0,
         "bet_team": "SA",
-        "bet_spread": -12.5,
+        "bet_spread": -13.5,
         "against_team": "CHI",
-        "message": "SA -12.5 vs CHI (\u039417.0: SA +16.5 vs CHI +33.5)"
+        "message": "SA -13.5 vs CHI (\u039417.0: SA +16.5 vs CHI +33.5)"
       },
       {
         "rank": 6,
@@ -185,16 +185,16 @@
         "tipoff_utc": "2026-12-19T01:00:00Z",
         "home_team": "MIN",
         "away_team": "LAL",
-        "home_spread": -2.5,
+        "home_spread": -3.5,
         "home_score_7d": -6.5,
         "away_score_7d": 6.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 13.0,
         "bet_team": "MIN",
-        "bet_spread": -2.5,
+        "bet_spread": -3.5,
         "against_team": "LAL",
-        "message": "MIN -2.5 vs LAL (\u039413.0: MIN -6.5 vs LAL +6.5)"
+        "message": "MIN -3.5 vs LAL (\u039413.0: MIN -6.5 vs LAL +6.5)"
       },
       {
         "rank": 9,
@@ -202,16 +202,16 @@
         "tipoff_utc": "2026-12-19T00:00:00Z",
         "home_team": "WSH",
         "away_team": "NY",
-        "home_spread": 6.5,
+        "home_spread": 7.5,
         "home_score_7d": 6.5,
         "away_score_7d": -5.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 12.0,
         "bet_team": "NY",
-        "bet_spread": -6.5,
+        "bet_spread": -7.5,
         "against_team": "WSH",
-        "message": "NY -6.5 @ WSH (\u039412.0: NY -5.5 vs WSH +6.5)"
+        "message": "NY -7.5 @ WSH (\u039412.0: NY -5.5 vs WSH +6.5)"
       },
       {
         "rank": 10,
@@ -236,16 +236,16 @@
         "tipoff_utc": "2026-12-19T00:00:00Z",
         "home_team": "TOR",
         "away_team": "GS",
-        "home_spread": -1.5,
+        "home_spread": 2.5,
         "home_score_7d": -16.5,
         "away_score_7d": -18.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 2.0,
         "bet_team": "GS",
-        "bet_spread": 1.5,
+        "bet_spread": -2.5,
         "against_team": "TOR",
-        "message": "GS +1.5 @ TOR (\u03942.0: GS -18.5 vs TOR -16.5)"
+        "message": "GS -2.5 @ TOR (\u03942.0: GS -18.5 vs TOR -16.5)"
       },
       {
         "rank": 12,
@@ -287,7 +287,7 @@
       "away_score_7d": 20.5,
       "abs_diff": 38.0,
       "message": "DET -1.5 vs CLE (\u039438.0: DET -17.5 vs CLE +20.5)",
-      "created_at": "2026-12-18T17:00:21+00:00",
+      "created_at": "2026-12-18T17:55:11+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -304,7 +304,7 @@
       "away_score_7d": -33.5,
       "abs_diff": 27.0,
       "message": "UTAH +12.5 @ BOS (\u039427.0: UTAH -33.5 vs BOS -6.5)",
-      "created_at": "2026-12-18T17:00:21+00:00",
+      "created_at": "2026-12-18T17:55:11+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -313,15 +313,15 @@
       "rank": 3,
       "game_id": "401910133",
       "bet_team": "OKC",
-      "bet_spread": -4.5,
+      "bet_spread": -3.5,
       "home_team": "CHA",
       "away_team": "OKC",
       "against_team": "CHA",
       "home_score_7d": 19.5,
       "away_score_7d": -3.5,
       "abs_diff": 23.0,
-      "message": "OKC -4.5 @ CHA (\u039423.0: OKC -3.5 vs CHA +19.5)",
-      "created_at": "2026-12-18T17:00:21+00:00",
+      "message": "OKC -3.5 @ CHA (\u039423.0: OKC -3.5 vs CHA +19.5)",
+      "created_at": "2026-12-18T17:55:11+00:00",
       "result": "pending",
       "final_score": null
     },
