@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T15:30:55.625564-05:00",
+  "updated": "2026-12-21T16:20:32.265992-05:00",
   "timezone": "America/New_York",
   "lookback_days": 7,
   "lookback_games": 1,
@@ -47,16 +47,16 @@
         "tipoff_utc": "2026-12-22T01:00:00Z",
         "home_team": "SA",
         "away_team": "MIL",
-        "home_spread": -10.5,
+        "home_spread": -11.5,
         "home_score_7d": 2.5,
         "away_score_7d": -10.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 13.0,
         "bet_team": "MIL",
-        "bet_spread": 10.5,
+        "bet_spread": 11.5,
         "against_team": "SA",
-        "message": "MIL +10.5 @ SA (\u039413.0: MIL -10.5 vs SA +2.5)"
+        "message": "MIL +11.5 @ SA (\u039413.0: MIL -10.5 vs SA +2.5)"
       }
     ],
     "slate": [
@@ -100,16 +100,16 @@
         "tipoff_utc": "2026-12-22T01:00:00Z",
         "home_team": "SA",
         "away_team": "MIL",
-        "home_spread": -10.5,
+        "home_spread": -11.5,
         "home_score_7d": 2.5,
         "away_score_7d": -10.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 13.0,
         "bet_team": "MIL",
-        "bet_spread": 10.5,
+        "bet_spread": 11.5,
         "against_team": "SA",
-        "message": "MIL +10.5 @ SA (\u039413.0: MIL -10.5 vs SA +2.5)"
+        "message": "MIL +11.5 @ SA (\u039413.0: MIL -10.5 vs SA +2.5)"
       },
       {
         "rank": 4,
@@ -151,16 +151,16 @@
         "tipoff_utc": "2026-12-22T03:30:00Z",
         "home_team": "LAC",
         "away_team": "DEN",
-        "home_spread": 10.5,
+        "home_spread": 11.5,
         "home_score_7d": -2.5,
         "away_score_7d": -13.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 11.0,
         "bet_team": "DEN",
-        "bet_spread": -10.5,
+        "bet_spread": -11.5,
         "against_team": "LAC",
-        "message": "DEN -10.5 @ LAC (\u039411.0: DEN -13.5 vs LAC -2.5)"
+        "message": "DEN -11.5 @ LAC (\u039411.0: DEN -13.5 vs LAC -2.5)"
       },
       {
         "rank": 7,
@@ -253,7 +253,7 @@
       "away_score_7d": 14.5,
       "abs_diff": 33.0,
       "message": "MIN -8.5 vs PHX (\u039433.0: MIN -18.5 vs PHX +14.5)",
-      "created_at": "2026-12-21T20:30:55+00:00",
+      "created_at": "2026-12-21T21:20:32+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -270,7 +270,7 @@
       "away_score_7d": -14.5,
       "abs_diff": 13.0,
       "message": "CHI +7.5 @ MIA (\u039413.0: CHI -14.5 vs MIA -1.5)",
-      "created_at": "2026-12-21T20:30:55+00:00",
+      "created_at": "2026-12-21T21:20:32+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -279,15 +279,15 @@
       "rank": 3,
       "game_id": "401910166",
       "bet_team": "MIL",
-      "bet_spread": 10.5,
+      "bet_spread": 11.5,
       "home_team": "SA",
       "away_team": "MIL",
       "against_team": "SA",
       "home_score_7d": 2.5,
       "away_score_7d": -10.5,
       "abs_diff": 13.0,
-      "message": "MIL +10.5 @ SA (\u039413.0: MIL -10.5 vs SA +2.5)",
-      "created_at": "2026-12-21T20:30:55+00:00",
+      "message": "MIL +11.5 @ SA (\u039413.0: MIL -10.5 vs SA +2.5)",
+      "created_at": "2026-12-21T21:20:32+00:00",
       "result": "pending",
       "final_score": null
     },
