@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T13:20:50.569010-05:00",
+  "generated_at": "2026-12-23T14:22:38.470654-05:00",
   "pick_date": "2026-12-23",
   "lookback_days": 7,
   "lookback_games": 1,
   "sync": {
     "espn_games": 94,
-    "spreads_touched": 20,
-    "results_touched": 3,
+    "spreads_touched": 3,
+    "results_touched": 0,
     "odds_api_updates": 0
   },
   "picks": [

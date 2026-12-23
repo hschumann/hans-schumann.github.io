@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T13:20:50.578869-05:00",
+  "updated": "2026-12-23T14:22:38.484327-05:00",
   "timezone": "America/New_York",
   "lookback_days": 7,
   "lookback_games": 1,
@@ -117,16 +117,16 @@
         "tipoff_utc": "2026-12-24T00:30:00Z",
         "home_team": "BOS",
         "away_team": "POR",
-        "home_spread": -9.5,
+        "home_spread": -10.5,
         "home_score_7d": -5.5,
         "away_score_7d": -26.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 21.0,
         "bet_team": "POR",
-        "bet_spread": 9.5,
+        "bet_spread": 10.5,
         "against_team": "BOS",
-        "message": "POR +9.5 @ BOS (\u039421.0: POR -26.5 vs BOS -5.5)"
+        "message": "POR +10.5 @ BOS (\u039421.0: POR -26.5 vs BOS -5.5)"
       },
       {
         "rank": 5,
@@ -253,16 +253,16 @@
         "tipoff_utc": "2026-12-24T01:00:00Z",
         "home_team": "NO",
         "away_team": "OKC",
-        "home_spread": 1.5,
+        "home_spread": 2.5,
         "home_score_7d": -7.5,
         "away_score_7d": -11.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 4.0,
         "bet_team": "OKC",
-        "bet_spread": -1.5,
+        "bet_spread": -2.5,
         "against_team": "NO",
-        "message": "OKC -1.5 @ NO (\u03944.0: OKC -11.5 vs NO -7.5)"
+        "message": "OKC -2.5 @ NO (\u03944.0: OKC -11.5 vs NO -7.5)"
       },
       {
         "rank": 13,
@@ -270,16 +270,16 @@
         "tipoff_utc": "2026-12-24T00:30:00Z",
         "home_team": "MIA",
         "away_team": "CHI",
-        "home_spread": -8.5,
+        "home_spread": -9.5,
         "home_score_7d": -1.5,
         "away_score_7d": 1.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 3.0,
         "bet_team": "MIA",
-        "bet_spread": -8.5,
+        "bet_spread": -9.5,
         "against_team": "CHI",
-        "message": "MIA -8.5 vs CHI (\u03943.0: MIA -1.5 vs CHI +1.5)"
+        "message": "MIA -9.5 vs CHI (\u03943.0: MIA -1.5 vs CHI +1.5)"
       },
       {
         "rank": 14,
@@ -338,7 +338,7 @@
       "away_score_7d": 26.5,
       "abs_diff": 36.0,
       "message": "LAL -3.5 vs DEN (\u039436.0: LAL -9.5 vs DEN +26.5)",
-      "created_at": "2026-12-23T18:20:50+00:00",
+      "created_at": "2026-12-23T19:22:38+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -355,7 +355,7 @@
       "away_score_7d": 13.5,
       "abs_diff": 35.0,
       "message": "SAC +7.5 vs DAL (\u039435.0: SAC -21.5 vs DAL +13.5)",
-      "created_at": "2026-12-23T18:20:50+00:00",
+      "created_at": "2026-12-23T19:22:38+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -372,7 +372,7 @@
       "away_score_7d": 3.5,
       "abs_diff": 23.0,
       "message": "SA -11.5 @ BKN (\u039423.0: SA +3.5 vs BKN +26.5)",
-      "created_at": "2026-12-23T18:20:50+00:00",
+      "created_at": "2026-12-23T19:22:38+00:00",
       "result": "pending",
       "final_score": null
     },
