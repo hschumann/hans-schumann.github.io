@@ -1,65 +1,13 @@
 {
-  "generated_at": "2026-12-23T14:22:38.470654-05:00",
-  "pick_date": "2026-12-23",
+  "generated_at": "2026-12-24T13:00:02.870106-05:00",
+  "pick_date": "2026-12-24",
   "lookback_days": 7,
   "lookback_games": 1,
   "sync": {
-    "espn_games": 94,
-    "spreads_touched": 3,
-    "results_touched": 0,
+    "espn_games": 96,
+    "spreads_touched": 4,
+    "results_touched": 15,
     "odds_api_updates": 0
   },
-  "picks": [
-    {
-      "rank": 1,
-      "game_id": "401910184",
-      "tipoff_utc": "2026-12-24T03:00:00Z",
-      "home_team": "LAL",
-      "away_team": "DEN",
-      "home_spread": -3.5,
-      "home_score_7d": -9.5,
-      "away_score_7d": 26.5,
-      "home_games_7d": 1,
-      "away_games_7d": 1,
-      "abs_diff": 36.0,
-      "bet_team": "LAL",
-      "bet_spread": -3.5,
-      "against_team": "DEN",
-      "message": "LAL -3.5 vs DEN (\u039436.0: LAL -9.5 vs DEN +26.5)"
-    },
-    {
-      "rank": 2,
-      "game_id": "401910185",
-      "tipoff_utc": "2026-12-24T03:00:00Z",
-      "home_team": "SAC",
-      "away_team": "DAL",
-      "home_spread": 7.5,
-      "home_score_7d": -21.5,
-      "away_score_7d": 13.5,
-      "home_games_7d": 1,
-      "away_games_7d": 1,
-      "abs_diff": 35.0,
-      "bet_team": "SAC",
-      "bet_spread": 7.5,
-      "against_team": "DAL",
-      "message": "SAC +7.5 vs DAL (\u039435.0: SAC -21.5 vs DAL +13.5)"
-    },
-    {
-      "rank": 3,
-      "game_id": "401910176",
-      "tipoff_utc": "2026-12-24T00:30:00Z",
-      "home_team": "BKN",
-      "away_team": "SA",
-      "home_spread": 11.5,
-      "home_score_7d": 26.5,
-      "away_score_7d": 3.5,
-      "home_games_7d": 1,
-      "away_games_7d": 1,
-      "abs_diff": 23.0,
-      "bet_team": "SA",
-      "bet_spread": -11.5,
-      "against_team": "BKN",
-      "message": "SA -11.5 @ BKN (\u039423.0: SA +3.5 vs BKN +26.5)"
-    }
-  ]
+  "picks": []
 }
