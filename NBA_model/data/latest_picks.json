@@ -1,13 +1,65 @@
 {
-  "generated_at": "2026-12-24T14:18:15.706192-05:00",
-  "pick_date": "2026-12-24",
+  "generated_at": "2026-12-25T13:00:10.355704-05:00",
+  "pick_date": "2026-12-25",
   "lookback_days": 7,
   "lookback_games": 1,
   "sync": {
-    "espn_games": 96,
-    "spreads_touched": 0,
+    "espn_games": 97,
+    "spreads_touched": 3,
     "results_touched": 0,
     "odds_api_updates": 0
   },
-  "picks": []
+  "picks": [
+    {
+      "rank": 1,
+      "game_id": "401909098",
+      "tipoff_utc": "2026-12-25T19:30:00Z",
+      "home_team": "BOS",
+      "away_team": "MIA",
+      "home_spread": -6.5,
+      "home_score_7d": -7.5,
+      "away_score_7d": -42.5,
+      "home_games_7d": 1,
+      "away_games_7d": 1,
+      "abs_diff": 35.0,
+      "bet_team": "MIA",
+      "bet_spread": 6.5,
+      "against_team": "BOS",
+      "message": "MIA +6.5 @ BOS (\u039435.0: MIA -42.5 vs BOS -7.5)"
+    },
+    {
+      "rank": 2,
+      "game_id": "401909101",
+      "tipoff_utc": "2026-12-26T03:30:00Z",
+      "home_team": "GS",
+      "away_team": "DEN",
+      "home_spread": 4.5,
+      "home_score_7d": -9.5,
+      "away_score_7d": 25.5,
+      "home_games_7d": 1,
+      "away_games_7d": 1,
+      "abs_diff": 35.0,
+      "bet_team": "GS",
+      "bet_spread": 4.5,
+      "against_team": "DEN",
+      "message": "GS +4.5 vs DEN (\u039435.0: GS -9.5 vs DEN +25.5)"
+    },
+    {
+      "rank": 3,
+      "game_id": "401909097",
+      "tipoff_utc": "2026-12-25T17:00:00Z",
+      "home_team": "NY",
+      "away_team": "SA",
+      "home_spread": 4.5,
+      "home_score_7d": -19.5,
+      "away_score_7d": -7.5,
+      "home_games_7d": 1,
+      "away_games_7d": 1,
+      "abs_diff": 12.0,
+      "bet_team": "NY",
+      "bet_spread": 4.5,
+      "against_team": "SA",
+      "message": "NY +4.5 vs SA (\u039412.0: NY -19.5 vs SA -7.5)"
+    }
+  ]
 }
