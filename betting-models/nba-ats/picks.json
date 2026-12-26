@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:03:12.016265-05:00",
+  "updated": "2026-12-26T12:52:44.357688-05:00",
   "timezone": "America/New_York",
   "lookback_days": 7,
   "lookback_games": 1,
@@ -134,16 +134,16 @@
         "tipoff_utc": "2026-12-26T18:00:00Z",
         "home_team": "WSH",
         "away_team": "POR",
-        "home_spread": 5.5,
+        "home_spread": 7.5,
         "home_score_7d": -4.5,
         "away_score_7d": 7.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 12.0,
         "bet_team": "WSH",
-        "bet_spread": 5.5,
+        "bet_spread": 7.5,
         "against_team": "POR",
-        "message": "WSH +5.5 vs POR (\u039412.0: WSH -4.5 vs POR +7.5)"
+        "message": "WSH +7.5 vs POR (\u039412.0: WSH -4.5 vs POR +7.5)"
       },
       {
         "rank": 6,
@@ -219,7 +219,7 @@
       "away_score_7d": -24.5,
       "abs_diff": 67.0,
       "message": "DET -4.5 @ CHI (\u039467.0: DET -24.5 vs CHI +42.5)",
-      "created_at": "2026-12-26T17:03:12+00:00",
+      "created_at": "2026-12-26T17:52:44+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -236,7 +236,7 @@
       "away_score_7d": -31.5,
       "abs_diff": 30.0,
       "message": "PHX +2.5 @ DAL (\u039430.0: PHX -31.5 vs DAL -1.5)",
-      "created_at": "2026-12-26T17:03:12+00:00",
+      "created_at": "2026-12-26T17:52:44+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -253,7 +253,7 @@
       "away_score_7d": 30.5,
       "abs_diff": 21.0,
       "message": "LAC +9.5 vs MEM (\u039421.0: LAC +9.5 vs MEM +30.5)",
-      "created_at": "2026-12-26T17:03:12+00:00",
+      "created_at": "2026-12-26T17:52:44+00:00",
       "result": "pending",
       "final_score": null
     },
