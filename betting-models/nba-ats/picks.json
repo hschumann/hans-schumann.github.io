@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:35:31.400894-05:00",
+  "updated": "2026-12-27T13:16:37.571112-05:00",
   "timezone": "America/New_York",
   "lookback_days": 7,
   "lookback_games": 1,
@@ -13,16 +13,16 @@
         "tipoff_utc": "2026-12-27T23:00:00Z",
         "home_team": "MIA",
         "away_team": "CHA",
-        "home_spread": -9.5,
+        "home_spread": -10.5,
         "home_score_7d": -39.5,
         "away_score_7d": 9.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 49.0,
         "bet_team": "MIA",
-        "bet_spread": -9.5,
+        "bet_spread": -10.5,
         "against_team": "CHA",
-        "message": "MIA -9.5 vs CHA (\u039449.0: MIA -39.5 vs CHA +9.5)"
+        "message": "MIA -10.5 vs CHA (\u039449.0: MIA -39.5 vs CHA +9.5)"
       },
       {
         "rank": 2,
@@ -66,16 +66,16 @@
         "tipoff_utc": "2026-12-27T23:00:00Z",
         "home_team": "MIA",
         "away_team": "CHA",
-        "home_spread": -9.5,
+        "home_spread": -10.5,
         "home_score_7d": -39.5,
         "away_score_7d": 9.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 49.0,
         "bet_team": "MIA",
-        "bet_spread": -9.5,
+        "bet_spread": -10.5,
         "against_team": "CHA",
-        "message": "MIA -9.5 vs CHA (\u039449.0: MIA -39.5 vs CHA +9.5)"
+        "message": "MIA -10.5 vs CHA (\u039449.0: MIA -39.5 vs CHA +9.5)"
       },
       {
         "rank": 2,
@@ -134,16 +134,16 @@
         "tipoff_utc": "2026-12-27T23:00:00Z",
         "home_team": "CLE",
         "away_team": "WSH",
-        "home_spread": -11.5,
+        "home_spread": -9.5,
         "home_score_7d": 4.5,
         "away_score_7d": 17.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 13.0,
         "bet_team": "CLE",
-        "bet_spread": -11.5,
+        "bet_spread": -9.5,
         "against_team": "WSH",
-        "message": "CLE -11.5 vs WSH (\u039413.0: CLE +4.5 vs WSH +17.5)"
+        "message": "CLE -9.5 vs WSH (\u039413.0: CLE +4.5 vs WSH +17.5)"
       },
       {
         "rank": 6,
@@ -185,16 +185,16 @@
         "tipoff_utc": "2026-12-28T00:00:00Z",
         "home_team": "SA",
         "away_team": "ATL",
-        "home_spread": -5.5,
+        "home_spread": -4.5,
         "home_score_7d": -2.5,
         "away_score_7d": -9.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 7.0,
         "bet_team": "ATL",
-        "bet_spread": 5.5,
+        "bet_spread": 4.5,
         "against_team": "SA",
-        "message": "ATL +5.5 @ SA (\u03947.0: ATL -9.5 vs SA -2.5)"
+        "message": "ATL +4.5 @ SA (\u03947.0: ATL -9.5 vs SA -2.5)"
       },
       {
         "rank": 9,
@@ -202,16 +202,16 @@
         "tipoff_utc": "2026-12-27T23:00:00Z",
         "home_team": "ORL",
         "away_team": "MIL",
-        "home_spread": -8.5,
+        "home_spread": -9.5,
         "home_score_7d": 6.5,
         "away_score_7d": 2.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 4.0,
         "bet_team": "MIL",
-        "bet_spread": 8.5,
+        "bet_spread": 9.5,
         "against_team": "ORL",
-        "message": "MIL +8.5 @ ORL (\u03944.0: MIL +2.5 vs ORL +6.5)"
+        "message": "MIL +9.5 @ ORL (\u03944.0: MIL +2.5 vs ORL +6.5)"
       },
       {
         "rank": 10,
@@ -236,16 +236,16 @@
         "tipoff_utc": "2026-12-27T23:00:00Z",
         "home_team": "NY",
         "away_team": "BKN",
-        "home_spread": -11.5,
+        "home_spread": -10.5,
         "home_score_7d": 2.5,
         "away_score_7d": 0.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 2.0,
         "bet_team": "BKN",
-        "bet_spread": 11.5,
+        "bet_spread": 10.5,
         "against_team": "NY",
-        "message": "BKN +11.5 @ NY (\u03942.0: BKN +0.5 vs NY +2.5)"
+        "message": "BKN +10.5 @ NY (\u03942.0: BKN +0.5 vs NY +2.5)"
       },
       {
         "rank": 12,
@@ -279,15 +279,15 @@
       "rank": 1,
       "game_id": "401910197",
       "bet_team": "MIA",
-      "bet_spread": -9.5,
+      "bet_spread": -10.5,
       "home_team": "MIA",
       "away_team": "CHA",
       "against_team": "CHA",
       "home_score_7d": -39.5,
       "away_score_7d": 9.5,
       "abs_diff": 49.0,
-      "message": "MIA -9.5 vs CHA (\u039449.0: MIA -39.5 vs CHA +9.5)",
-      "created_at": "2026-12-27T17:35:31+00:00",
+      "message": "MIA -10.5 vs CHA (\u039449.0: MIA -39.5 vs CHA +9.5)",
+      "created_at": "2026-12-27T18:16:37+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -304,7 +304,7 @@
       "away_score_7d": 23.5,
       "abs_diff": 36.0,
       "message": "LAC +9.5 vs PHI (\u039436.0: LAC -12.5 vs PHI +23.5)",
-      "created_at": "2026-12-27T17:35:31+00:00",
+      "created_at": "2026-12-27T18:16:37+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -321,7 +321,7 @@
       "away_score_7d": 12.5,
       "abs_diff": 36.0,
       "message": "LAL -2.5 vs MEM (\u039436.0: LAL -23.5 vs MEM +12.5)",
-      "created_at": "2026-12-27T17:35:31+00:00",
+      "created_at": "2026-12-27T18:16:37+00:00",
       "result": "pending",
       "final_score": null
     },
