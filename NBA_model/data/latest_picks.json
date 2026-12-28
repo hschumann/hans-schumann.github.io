@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T16:45:46.204079-05:00",
+  "generated_at": "2026-12-28T18:04:10.623130-05:00",
   "pick_date": "2026-12-28",
   "lookback_days": 7,
   "lookback_games": 1,
   "sync": {
     "espn_games": 98,
-    "spreads_touched": 4,
-    "results_touched": 12,
+    "spreads_touched": 3,
+    "results_touched": 0,
     "odds_api_updates": 0
   },
   "picks": [
@@ -16,16 +16,16 @@
       "tipoff_utc": "2026-12-29T01:00:00Z",
       "home_team": "BOS",
       "away_team": "CLE",
-      "home_spread": -10.5,
+      "home_spread": -9.5,
       "home_score_7d": 39.5,
       "away_score_7d": 9.5,
       "home_games_7d": 1,
       "away_games_7d": 1,
       "abs_diff": 30.0,
       "bet_team": "CLE",
-      "bet_spread": 10.5,
+      "bet_spread": 9.5,
       "against_team": "BOS",
-      "message": "CLE +10.5 @ BOS (\u039430.0: CLE +9.5 vs BOS +39.5)"
+      "message": "CLE +9.5 @ BOS (\u039430.0: CLE +9.5 vs BOS +39.5)"
     },
     {
       "rank": 2,
@@ -33,16 +33,16 @@
       "tipoff_utc": "2026-12-29T03:30:00Z",
       "home_team": "DEN",
       "away_team": "MIN",
-      "home_spread": -5.5,
+      "home_spread": -6.5,
       "home_score_7d": 12.5,
       "away_score_7d": -2.5,
       "home_games_7d": 1,
       "away_games_7d": 1,
       "abs_diff": 15.0,
       "bet_team": "MIN",
-      "bet_spread": 5.5,
+      "bet_spread": 6.5,
       "against_team": "DEN",
-      "message": "MIN +5.5 @ DEN (\u039415.0: MIN -2.5 vs DEN +12.5)"
+      "message": "MIN +6.5 @ DEN (\u039415.0: MIN -2.5 vs DEN +12.5)"
     },
     {
       "rank": 3,
