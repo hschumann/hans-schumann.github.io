@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T14:11:00.132502-05:00",
+  "generated_at": "2026-12-31T15:17:00.846755-05:00",
   "pick_date": "2026-12-31",
   "lookback_days": 7,
   "lookback_games": 1,
   "sync": {
     "espn_games": 97,
-    "spreads_touched": 8,
-    "results_touched": 6,
+    "spreads_touched": 2,
+    "results_touched": 0,
     "odds_api_updates": 0
   },
   "picks": [
@@ -33,16 +33,16 @@
       "tipoff_utc": "2026-12-31T23:00:00Z",
       "home_team": "SAC",
       "away_team": "BKN",
-      "home_spread": 4.5,
+      "home_spread": 5.5,
       "home_score_7d": -33.5,
       "away_score_7d": -4.5,
       "home_games_7d": 1,
       "away_games_7d": 1,
       "abs_diff": 29.0,
       "bet_team": "SAC",
-      "bet_spread": 4.5,
+      "bet_spread": 5.5,
       "against_team": "BKN",
-      "message": "SAC +4.5 vs BKN (\u039429.0: SAC -33.5 vs BKN -4.5)"
+      "message": "SAC +5.5 vs BKN (\u039429.0: SAC -33.5 vs BKN -4.5)"
     },
     {
       "rank": 3,

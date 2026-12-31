@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T14:11:00.150948-05:00",
+  "updated": "2026-12-31T15:17:00.860706-05:00",
   "timezone": "America/New_York",
   "lookback_days": 7,
   "lookback_games": 1,
@@ -30,16 +30,16 @@
         "tipoff_utc": "2026-12-31T23:00:00Z",
         "home_team": "SAC",
         "away_team": "BKN",
-        "home_spread": 4.5,
+        "home_spread": 5.5,
         "home_score_7d": -33.5,
         "away_score_7d": -4.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 29.0,
         "bet_team": "SAC",
-        "bet_spread": 4.5,
+        "bet_spread": 5.5,
         "against_team": "BKN",
-        "message": "SAC +4.5 vs BKN (\u039429.0: SAC -33.5 vs BKN -4.5)"
+        "message": "SAC +5.5 vs BKN (\u039429.0: SAC -33.5 vs BKN -4.5)"
       },
       {
         "rank": 3,
@@ -83,16 +83,16 @@
         "tipoff_utc": "2026-12-31T23:00:00Z",
         "home_team": "SAC",
         "away_team": "BKN",
-        "home_spread": 4.5,
+        "home_spread": 5.5,
         "home_score_7d": -33.5,
         "away_score_7d": -4.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 29.0,
         "bet_team": "SAC",
-        "bet_spread": 4.5,
+        "bet_spread": 5.5,
         "against_team": "BKN",
-        "message": "SAC +4.5 vs BKN (\u039429.0: SAC -33.5 vs BKN -4.5)"
+        "message": "SAC +5.5 vs BKN (\u039429.0: SAC -33.5 vs BKN -4.5)"
       },
       {
         "rank": 3,
@@ -185,16 +185,16 @@
         "tipoff_utc": "2027-01-01T02:00:00Z",
         "home_team": "PHX",
         "away_team": "NY",
-        "home_spread": 2.5,
+        "home_spread": -1.5,
         "home_score_7d": 1.5,
         "away_score_7d": -1.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 3.0,
         "bet_team": "NY",
-        "bet_spread": -2.5,
+        "bet_spread": 1.5,
         "against_team": "PHX",
-        "message": "NY -2.5 @ PHX (\u03943.0: NY -1.5 vs PHX +1.5)"
+        "message": "NY +1.5 @ PHX (\u03943.0: NY -1.5 vs PHX +1.5)"
       }
     ]
   },
@@ -219,7 +219,7 @@
       "away_score_7d": -18.5,
       "abs_diff": 37.0,
       "message": "DEN -1.5 @ MIN (\u039437.0: DEN -18.5 vs MIN +18.5)",
-      "created_at": "2026-12-31T19:11:00+00:00",
+      "created_at": "2026-12-31T20:17:00+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -228,15 +228,15 @@
       "rank": 2,
       "game_id": "401910231",
       "bet_team": "SAC",
-      "bet_spread": 4.5,
+      "bet_spread": 5.5,
       "home_team": "SAC",
       "away_team": "BKN",
       "against_team": "BKN",
       "home_score_7d": -33.5,
       "away_score_7d": -4.5,
       "abs_diff": 29.0,
-      "message": "SAC +4.5 vs BKN (\u039429.0: SAC -33.5 vs BKN -4.5)",
-      "created_at": "2026-12-31T19:11:00+00:00",
+      "message": "SAC +5.5 vs BKN (\u039429.0: SAC -33.5 vs BKN -4.5)",
+      "created_at": "2026-12-31T20:17:00+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -253,7 +253,7 @@
       "away_score_7d": 19.5,
       "abs_diff": 27.0,
       "message": "NO +10.5 vs LAL (\u039427.0: NO -7.5 vs LAL +19.5)",
-      "created_at": "2026-12-31T19:11:00+00:00",
+      "created_at": "2026-12-31T20:17:00+00:00",
       "result": "pending",
       "final_score": null
     },
