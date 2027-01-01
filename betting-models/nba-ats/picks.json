@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:10:47.722670-05:00",
+  "updated": "2027-01-01T15:35:41.967148-05:00",
   "timezone": "America/New_York",
   "lookback_days": 7,
   "lookback_games": 1,
@@ -134,16 +134,16 @@
         "tipoff_utc": "2027-01-02T01:00:00Z",
         "home_team": "MIL",
         "away_team": "PHI",
-        "home_spread": 13.5,
+        "home_spread": 12.5,
         "home_score_7d": -6.5,
         "away_score_7d": -1.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 5.0,
         "bet_team": "MIL",
-        "bet_spread": 13.5,
+        "bet_spread": 12.5,
         "against_team": "PHI",
-        "message": "MIL +13.5 vs PHI (\u03945.0: MIL -6.5 vs PHI -1.5)"
+        "message": "MIL +12.5 vs PHI (\u03945.0: MIL -6.5 vs PHI -1.5)"
       },
       {
         "rank": 6,
@@ -185,7 +185,7 @@
       "away_score_7d": 17.5,
       "abs_diff": 23.0,
       "message": "HOU -13.5 vs DAL (\u039423.0: HOU -5.5 vs DAL +17.5)",
-      "created_at": "2027-01-01T19:10:47+00:00",
+      "created_at": "2027-01-01T20:35:41+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -202,7 +202,7 @@
       "away_score_7d": 13.5,
       "abs_diff": 19.0,
       "message": "WSH +12.5 vs SA (\u039419.0: WSH -5.5 vs SA +13.5)",
-      "created_at": "2027-01-01T19:10:47+00:00",
+      "created_at": "2027-01-01T20:35:41+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -219,7 +219,7 @@
       "away_score_7d": 26.5,
       "abs_diff": 19.0,
       "message": "DET -6.5 vs ORL (\u039419.0: DET +7.5 vs ORL +26.5)",
-      "created_at": "2027-01-01T19:10:47+00:00",
+      "created_at": "2027-01-01T20:35:41+00:00",
       "result": "pending",
       "final_score": null
     },
