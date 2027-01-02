@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T12:38:18.701032-05:00",
+  "updated": "2027-01-02T13:47:08.472155-05:00",
   "timezone": "America/New_York",
   "lookback_days": 7,
   "lookback_games": 1,
@@ -117,16 +117,16 @@
         "tipoff_utc": "2027-01-03T00:30:00Z",
         "home_team": "ATL",
         "away_team": "DAL",
-        "home_spread": -6.5,
+        "home_spread": -5.5,
         "home_score_7d": 6.5,
         "away_score_7d": 23.5,
         "home_games_7d": 1,
         "away_games_7d": 1,
         "abs_diff": 17.0,
         "bet_team": "ATL",
-        "bet_spread": -6.5,
+        "bet_spread": -5.5,
         "against_team": "DAL",
-        "message": "ATL -6.5 vs DAL (\u039417.0: ATL +6.5 vs DAL +23.5)"
+        "message": "ATL -5.5 vs DAL (\u039417.0: ATL +6.5 vs DAL +23.5)"
       },
       {
         "rank": 5,
@@ -253,7 +253,7 @@
       "away_score_7d": -18.5,
       "abs_diff": 36.0,
       "message": "SAC +12.5 @ PHX (\u039436.0: SAC -18.5 vs PHX +17.5)",
-      "created_at": "2027-01-02T17:38:18+00:00",
+      "created_at": "2027-01-02T18:47:08+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -270,7 +270,7 @@
       "away_score_7d": -17.5,
       "abs_diff": 25.0,
       "message": "NY +3.5 @ DEN (\u039425.0: NY -17.5 vs DEN +7.5)",
-      "created_at": "2027-01-02T17:38:18+00:00",
+      "created_at": "2027-01-02T18:47:08+00:00",
       "result": "pending",
       "final_score": null
     },
@@ -287,7 +287,7 @@
       "away_score_7d": -7.5,
       "abs_diff": 19.0,
       "message": "IND +2.5 vs MIN (\u039419.0: IND -26.5 vs MIN -7.5)",
-      "created_at": "2027-01-02T17:38:18+00:00",
+      "created_at": "2027-01-02T18:47:08+00:00",
       "result": "pending",
       "final_score": null
     },
